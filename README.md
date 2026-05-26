@@ -1,38 +1,67 @@
 # Selenium Bugs Form Automation
 
-Automatización end-to-end del formulario `https://qa-practice.netlify.app/bugs-form` con Java 17, Selenium 4 y TestNG, aplicando Page Object Model + Page Factory + Fluent Interface.
+Automatización end-to-end del formulario `https://qa-practice.netlify.app/bugs-form` aplicando Page Object Model + Page Factory + Fluent Interface.
 
-## Aspirante
+## Información del aspirante
 
-- **Nombre:** Juan Diego Medina Pulido
-- **Correo:** juandiegomedina.088@gmail.com
-- **Teléfono:** 3102715535
+| Campo | Valor |
+|---|---|
+| Nombre completo | Juan Diego Medina Pulido |
+| Correo | juandiegomedina.088@gmail.com |
+| Teléfono | 3102715535 |
+| Cargo | Automation QA |
+| Repositorio | https://github.com/JuanMedina2403/Pruebasoftesting |
 
-## Stack
+## Herramientas
 
-Java 17 · Maven · Selenium 4.21 · WebDriverManager · TestNG 7.10 · ExtentReports 5 · AssertJ · SLF4J + Logback · Jackson.
+| Herramienta | Versión | Uso |
+|---|---|---|
+| Java JDK | 17 | Lenguaje de programación |
+| Apache Maven | 3.9+ | Build y gestión del ciclo de vida |
+| Selenium WebDriver | 4.21.0 | Automatización del navegador |
+| Google Chrome / Mozilla Firefox | última estable | Navegadores soportados |
+| IntelliJ IDEA / VS Code | — | IDE recomendado (opcional) |
 
-## Prerrequisitos
+## Gestor de dependencias
 
-- JDK 17
-- Maven 3.9+
-- Chrome y/o Firefox
+**Apache Maven** (declarado en `pom.xml`). Resuelve y descarga de Maven Central todas las librerías al ejecutar cualquier `mvn ...`.
 
-## Ejecución
+## Librerías empleadas
+
+| Librería | Versión | Propósito |
+|---|---|---|
+| `selenium-java` | 4.21.0 | API de Selenium WebDriver |
+| `webdrivermanager` (Bonigarcia) | 5.8.0 | Descarga y gestión automática de drivers |
+| `testng` | 7.10.2 | Runner de pruebas, DataProviders, Listeners |
+| `extentreports` | 5.1.2 | Reportes HTML interactivos con screenshots |
+| `assertj-core` | 3.26.0 | Asserts fluidos y legibles |
+| `slf4j-api` | 2.0.13 | API estándar de logging |
+| `logback-classic` | 1.5.6 | Implementación de logging (consola + archivo) |
+| `jackson-databind` | 2.17.1 | Lectura de datos de prueba en JSON |
+
+## Forma de ejecución
+
+Desde la raíz del proyecto:
 
 ```bash
 mvn clean test
-mvn clean test -Dbrowser=firefox
-mvn clean test -Dheadless=true
 ```
 
-## Salidas
+Opciones adicionales:
 
-- Reporte HTML: `target/extent-reports/`
-- Screenshots en fallo: `target/screenshots/`
+```bash
+mvn clean test -Dbrowser=firefox
+mvn clean test -Dheadless=true
+mvn clean test -Dbrowser=chrome -Dheadless=true
+```
+
+## Salidas generadas
+
+- Reporte HTML: `target/extent-reports/extent-report_<timestamp>.html`
+- Screenshots: `target/screenshots/`
 - Logs: `target/logs/automation.log`
 
-## Estructura
+## Estructura del proyecto
 
 ```
 src/
